@@ -1,20 +1,22 @@
 {
   "date": "2026-12-14",
-  "version": "1.0",
+  "version": "1.1",
   "title": "12.14.(월) 데이터 동향 분석",
   "collection": {
     "from": "2026-12-11T05:03:00+09:00",
-    "to": "2026-12-14T05:00:40+09:00",
-    "note": "직전 보고서 표시 마감과 이번 실행 시작 기준; 실제 검색 종료 시각 미확인"
+    "to": "2026-12-14T06:51:00+09:00",
+    "note": "06:51 요청 기준 최신화; 기존 수집 시작 유지, 실제 검색 종료 시각 미확인"
   },
   "verification": "verified",
-  "verificationNote": "실제 검색 결과의 제목·날짜·URL·요약 근거 확인. 일부 시각 및 개별 영상 미확인. 임시공휴일 지정 검색에서 해당 결과 없음.",
+  "verificationNote": "실제 검색 결과의 제목·날짜·URL·요약 근거 확인. 일부 시각 및 개별 영상 미확인. 임시공휴일 지정 검색에서 해당 결과 없음. 기존 7건은 저장 원본에서 유지하고 신규 3건은 이번 실제 검색 결과에서 확인. 영상 재검색 및 공휴일 재확인 미실시.",
   "keywords": [
     "데이터 파이프라인",
     "피지컬 AI",
     "양자내성암호",
     "개인정보",
-    "데이터센터"
+    "데이터센터",
+    "AI 반도체",
+    "사이버보안"
   ],
   "education": {
     "topic": "데이터 파이프라인",
@@ -116,6 +118,33 @@
       "published": "12.11. 20:05 원문 표기",
       "url": "https://www.reuters.com/world/china/nvidia-trades-chip-sales-rentals-taking-risks-aging-hardware-2026-12-11/",
       "summary": "로이터는 엔비디아의 반도체 임대 사업과 장비 노후화에 따른 위험을 보도했다."
+    },
+    {
+      "category": "국내",
+      "defense": false,
+      "title": "삼성전자, 국내 AI반도체 설계기업 리벨리온에 지분 투자 검토",
+      "source": "연합뉴스",
+      "published": "12.13. 14:19 KST",
+      "url": "https://www.yna.co.kr/view/AKR20261213032100003",
+      "summary": "삼성전자가 국내 AI 반도체 설계기업 리벨리온에 대한 지분 투자를 검토 중인 것으로 보도됐다."
+    },
+    {
+      "category": "국내",
+      "defense": false,
+      "title": "전남광주, 반도체·데이터센터·냉각장비 연계 AI생태계 육성",
+      "source": "연합뉴스",
+      "published": "12.13. 12:51 KST",
+      "url": "https://www.yna.co.kr/view/AKR20261213029000054",
+      "summary": "전남광주가 반도체 산업단지, GPU센터 및 냉각장비 생산시설을 연계하는 AI 산업 생태계 조성을 추진한다."
+    },
+    {
+      "category": "국외",
+      "defense": false,
+      "title": "미국 메릴랜드주, 정부 웹사이트 사이버 공격에 비상사태 선포",
+      "source": "The Guardian",
+      "published": "12.11. 16:17 EST (12.12. 06:17 KST)",
+      "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
+      "summary": "메릴랜드주가 사이버 공격에 대응해 실업보험 포털을 중단하고 비상사태를 선포했다."
     }
   ],
   "video": {
