@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-14",
+  "version": "1.0",
+  "title": "12.14.(월) 데이터 동향 분석",
+  "collection": {
+    "from": "2026-12-11T05:03:00+09:00",
+    "to": "2026-12-14T05:00:40+09:00",
+    "note": "직전 보고서 표시 마감과 이번 실행 시작 기준; 실제 검색 종료 시각 미확인"
+  },
+  "verification": "verified",
+  "verificationNote": "실제 검색 결과의 제목·날짜·URL·요약 근거 확인. 일부 시각 및 개별 영상 미확인. 임시공휴일 지정 검색에서 해당 결과 없음.",
+  "keywords": [
+    "데이터 파이프라인",
+    "피지컬 AI",
+    "양자내성암호",
+    "개인정보",
+    "데이터센터"
+  ],
+  "education": {
+    "topic": "데이터 파이프라인",
+    "english": "Data Pipeline",
+    "definition": "데이터를 원천에서 목적지로 이동시키고 필요한 처리를 수행하는 일련의 연결된 작업이다.",
+    "diagram": "원천 → 수집 → 검증·변환 → 저장 → 활용 (오류 발생 시 기록·알림·재처리)",
+    "analogy": "택배가 집하, 분류, 운송, 배송 단계를 거치는 것과 같다.",
+    "explanation": "ETL은 파이프라인의 한 구현 방식이며 파이프라인은 수집, 검증, 적재, 모니터링 등 더 넓은 흐름을 포함할 수 있다. 배치 방식은 일정 주기로 처리하고 스트리밍 방식은 이벤트를 지속 처리한다.",
+    "practice": "가상 도서관에서 대출 기록 100건 중 형식 오류 3건을 격리하고 정상 97건을 저장한다. 오류 3건은 원천 확인 후 재처리하며 원본과 처리 이력을 보존한다.",
+    "takeaway": "파이프라인은 데이터 이동뿐 아니라 처리 과정의 신뢰성과 반복 가능성을 확보한다.",
+    "quiz": [
+      {
+        "q": "파이프라인의 주요 목적은?",
+        "o": [
+          "데이터 이동과 처리의 연결",
+          "모든 원본 삭제",
+          "암호 해제",
+          "모델 크기 축소"
+        ],
+        "a": 0,
+        "e": "수집부터 활용까지 연결된 작업을 구성한다."
+      },
+      {
+        "q": "형식 오류가 발견되면?",
+        "o": [
+          "무조건 삭제",
+          "정상으로 표시",
+          "격리·기록 후 확인 및 재처리",
+          "전체 데이터를 복제"
+        ],
+        "a": 2,
+        "e": "오류 기록과 재처리로 누락과 품질 저하를 방지한다."
+      }
+    ],
+    "links": [
+      "https://aws.amazon.com/what-is/etl/"
+    ]
+  },
+  "articles": [
+    {
+      "category": "국내",
+      "defense": true,
+      "title": "국방과 민간의 기술협력, 미래 성장동력으로",
+      "source": "산업통상부",
+      "published": "12.11. 11:00 KST",
+      "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172531/view?mno=&pageIndex=1",
+      "summary": "민군기술협력 성과발표회에서 피지컬 AI 기술의 민군 협력 방안과 2027년 추진계획을 발표했다."
+    },
+    {
+      "category": "국내",
+      "defense": false,
+      "title": "'500만명 참여' 전국민 AI 경진대회…내년엔 에이전트로 확대",
+      "source": "연합뉴스",
+      "published": "12.11. 11:00 KST",
+      "url": "https://www.yna.co.kr/view/AKR20261211030300017",
+      "summary": "전국민 AI 경진대회에 500만 명이 참여했으며 내년에는 AI 에이전트와 피지컬 AI 대회를 신설할 계획이다."
+    },
+    {
+      "category": "국내",
+      "defense": false,
+      "title": "‘Q데이’ 오기 전에 바꿔라…양자내성암호 전환 시계 빨라진 까닭",
+      "source": "비즈한국",
+      "published": "12.11. 13:19 KST",
+      "url": "https://bizhankook.com/articles/government-advances-deadline-industry-secures-demand.html",
+      "summary": "양자내성암호 전환 일정이 앞당겨지면서 기존 암호 자산 파악과 성능 부담, 전문인력 확보가 과제로 제시됐다."
+    },
+    {
+      "category": "국외",
+      "defense": false,
+      "title": "데이터센터 확대로 텍사스 전력 수요가 6년간 세 배로 늘어날 가능성",
+      "source": "Reuters",
+      "published": "12.11. 시각 미확인",
+      "url": "https://www.reuters.com/business/energy/ercot-review-texas-data-centers-disqualifies-18-projects-2026-12-11/",
+      "summary": "텍사스 전력망 운영기관 ERCOT는 데이터센터 개발 수요로 2032년 전력 수요가 크게 늘어날 수 있다고 전망했다."
+    },
+    {
+      "category": "국외",
+      "defense": false,
+      "title": "캐릭터AI가 1억 명 이상 젊은 이용자의 대화 데이터를 보유했을 가능성",
+      "source": "Reuters",
+      "published": "12.11. 22:57 원문 표기",
+      "url": "https://www.reuters.com/legal/litigation/characterai-may-have-chat-data-over-100-million-young-users-watchdog-says-2026-12-11/",
+      "summary": "감시단체가 캐릭터AI의 젊은 이용자 대화 데이터 보유 규모에 관한 우려를 제기했다."
+    },
+    {
+      "category": "국외",
+      "defense": false,
+      "title": "딜로이트, 사이버보안 사고로 미국 직원 급여 데이터 영향 확인",
+      "source": "Reuters",
+      "published": "12.11. 20:06 원문 표기",
+      "url": "https://www.reuters.com/technology/deloitte-says-us-employee-payroll-data-affected-by-cybersecurity-incident-2026-12-11/",
+      "summary": "딜로이트는 사이버보안 사고로 미국 직원의 급여 데이터가 영향을 받았다고 밝혔다."
+    },
+    {
+      "category": "국외",
+      "defense": false,
+      "title": "엔비디아, 반도체 판매에서 임대로 전환하며 장비 노후화 위험 부담",
+      "source": "Reuters",
+      "published": "12.11. 20:05 원문 표기",
+      "url": "https://www.reuters.com/world/china/nvidia-trades-chip-sales-rentals-taking-risks-aging-hardware-2026-12-11/",
+      "summary": "로이터는 엔비디아의 반도체 임대 사업과 장비 노후화에 따른 위험을 보도했다."
+    }
+  ],
+  "video": {
+    "status": "미확보",
+    "reason": "검색에서 직접 시청 URL·제목·채널·재생시간을 확인할 개별 영상 미확보",
+    "searchUrl": "https://www.youtube.com/results?search_query=데이터+파이프라인+ETL"
+  }
+}
