@@ -1,21 +1,23 @@
 {
   "date": "2026-12-15",
-  "version": "1.0",
+  "version": "1.1",
   "title": "12.15.(화) 데이터 동향 분석",
   "collection": {
     "from": "2026-12-14T06:51:00+09:00",
-    "to": "2026-12-15T04:55:38+09:00",
-    "note": "직전 저장 보고서의 요청 기준 마감부터 이번 실행 시작 기준까지; 실제 검색 종료 시각 미확인"
+    "to": "2026-12-15T07:17:00+09:00",
+    "note": "07:17 요청 기준 최신화; 실제 검색 종료 시각 미확인"
   },
   "verification": "verified",
-  "verificationNote": "실제 웹 검색에서 제목·발행일·원문 URL·요약 근거 확인 및 중복 제외. 일부 해외 발행시각 미확인. 공휴일법과 월력요항 확인, 임시공휴일 지정 검색에서 확인되지 않음. 영상 자막 및 재생시간 미확인.",
+  "verificationNote": "실제 웹 검색에서 제목·발행일·원문 URL·요약 근거 확인 및 중복 제외. 일부 해외 발행시각 미확인. 공휴일법과 월력요항 확인, 임시공휴일 지정 검색에서 확인되지 않음. 영상 자막 및 재생시간 미확인. 기존 8건 유지, 추가 2건 검색 결과 및 기사 내용 확인. 국내외 분류는 보도 대상 기준이며 위성 SW 협력은 군용 여부 미확인으로 일반 분류.",
   "keywords": [
     "데이터 리니지",
     "데이터 주권",
     "국방 AI",
     "클라우드",
     "개인정보",
-    "사이버보안"
+    "사이버보안",
+    "위성 데이터",
+    "AI 인프라"
   ],
   "education": {
     "topic": "데이터 리니지",
@@ -126,6 +128,24 @@
       "published": "12.14. 시각 미확인",
       "url": "https://www.reuters.com/legal/government/new-york-becomes-second-us-city-ban-personalized-pricing-2026-12-14/",
       "summary": "뉴욕시가 개인정보를 이용한 개인별 가격 책정을 금지하는 법을 통과시켰으며 일부 자발적 할인은 허용한다."
+    },
+    {
+      "category": "국내",
+      "defense": false,
+      "title": "메이사, 한국항공우주산업(KAI)과 위성 관제·전처리 SW 개발",
+      "source": "Welaunch",
+      "published": "12.14. 19:50 KST",
+      "url": "https://welaunch.kr/post/welaunch/DId3q8RqQT4OuMoxpske",
+      "summary": "메이사와 KAI가 위성 관제 및 원시 데이터를 영상으로 변환하는 지상국 소프트웨어 개발에 협력한다."
+    },
+    {
+      "category": "국외",
+      "defense": false,
+      "title": "미국 은퇴금융 서비스 기업 애신, 개인정보 유출 공개",
+      "source": "Reuters",
+      "published": "12.14. 현지 날짜, 시각 미확인",
+      "url": "https://www.reuters.com/technology/apollos-athene-reveals-data-breach-ai-fuelled-hacks-surge-2026-12-14/",
+      "summary": "애신은 다수 개인의 정보가 탈취된 침해 사고를 공개했으며 전체 피해 범위는 조사 중이다."
     }
   ],
   "video": {
