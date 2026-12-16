@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-17",
+  "version": "1.0",
+  "title": "12.17.(목) 데이터 동향 분석",
+  "collection": {
+    "from": "2026-12-16T07:05:00+09:00",
+    "to": "2026-12-17T04:57:25+09:00",
+    "note": "직전 보고서 요청 기준 마감 사용; 실제 검색 시작 04:57:12경, 검색 직후 시각 확인 04:57:25 KST. 일부 해외 발행시각 미확인."
+  },
+  "verification": "verified",
+  "verificationNote": "실제 웹 검색 결과의 제목·날짜·URL·요약 근거 확인 및 중복 제외. 일부 해외 발행시각 미확인. 월력요항 확인, 임시공휴일 지정 검색에서 확인되지 않음. 영상 재생시간 미확인.",
+  "keywords": [
+    "데이터 품질",
+    "데이터 가치평가",
+    "국방 AI",
+    "기술보호",
+    "데이터센터",
+    "사이버보안"
+  ],
+  "education": {
+    "topic": "데이터 품질",
+    "english": "Data Quality",
+    "definition": "데이터가 사용 목적에 필요한 품질 기준을 얼마나 충족하는지를 나타낸다.",
+    "diagram": "원천 데이터 → 품질 규칙 정의 → 검사 → 오류 수정 → 재검사 및 활용",
+    "analogy": "요리 전 식재료의 신선도와 수량을 확인하는 것과 같다.",
+    "explanation": "정확성은 실제 값과의 일치, 완전성은 필수값 누락 여부, 유효성은 형식·범위 준수, 일관성은 동일 기준의 값 일치, 고유성은 중복 여부, 적시성은 필요한 시점의 최신성을 뜻한다. 형식이 맞아도 실제 값이 틀릴 수 있다.",
+    "practice": "가상 꽃집 배송기록 100건 중 필수 배송일이 누락된 4건을 발견했다. 배송일 완전성은 96%다. 원천 주문 기록으로 누락값을 확인하고 수정 후 재검사한다. 이 수치는 전체 품질 점수가 아니다.",
+    "takeaway": "좋은 데이터는 많기만 한 데이터가 아니라 목적에 맞는 기준을 충족하는 데이터다.",
+    "quiz": [
+      {
+        "q": "필수 배송일 100건 중 4건이 누락되면 완전성은?",
+        "o": [
+          "4%",
+          "96%",
+          "100%",
+          "측정 불가"
+        ],
+        "a": 1,
+        "e": "96건에 필수값이 있으므로 96%다."
+      },
+      {
+        "q": "날짜 형식이 맞으면 실제 날짜도 반드시 정확한가?",
+        "o": [
+          "항상 그렇다",
+          "중복이면 그렇다",
+          "아니다, 원천 확인이 필요하다",
+          "날짜는 검사할 수 없다"
+        ],
+        "a": 2,
+        "e": "유효성과 정확성은 서로 다른 품질 기준이다."
+      }
+    ],
+    "links": [
+      "https://www.ibm.com/kr-ko/think/topics/data-quality",
+      "https://www.ibm.com/kr-ko/think/topics/data-quality-management"
+    ]
+  },
+  "articles": [
+    {
+      "category": "국내",
+      "defense": true,
+      "title": "마키나락스, LIG시스템과 국방·제조 AI 사업 협력",
+      "source": "조선비즈",
+      "published": "12.16. 10:43 KST",
+      "url": "https://biz.chosun.com/it-science/ict/2026/12/16/N2AEJE6W75GAHLTIHHWPN6EC7Q/",
+      "summary": "양사가 국방·제조 분야 AI 사업 협력을 위한 업무협약을 체결했다."
+    },
+    {
+      "category": "국내",
+      "defense": true,
+      "title": "방산기술 보호 강화로 K-방산 경쟁력 지킨다!",
+      "source": "방위사업청",
+      "published": "12.16. 시각 미확인",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156794028&pWise=mSub&pWiseSub=C1",
+      "summary": "방위사업청은 관계기관 합동설명회를 통해 AI 시대의 방산기술 보호 정책과 지원 방향을 제시했다."
+    },
+    {
+      "category": "국내",
+      "defense": false,
+      "title": "정부, 기업 데이터 가치평가로 274억원 투자·보증 유치",
+      "source": "연합뉴스",
+      "published": "12.16. 13:30 KST",
+      "url": "https://www.yna.co.kr/view/AKR20261216048000017",
+      "summary": "기업 데이터 가치평가를 통해 274억원 규모의 투자·보증을 유치했다고 보도했다."
+    },
+    {
+      "category": "국내",
+      "defense": false,
+      "title": "하동군, 내년에 'AI 군민지원청·빅데이터 플랫폼' 구축",
+      "source": "연합뉴스",
+      "published": "12.16. 14:40 KST",
+      "url": "https://www.yna.co.kr/view/AKR20261216123300052",
+      "summary": "하동군은 AI 민원 지원과 행정 데이터 분석 플랫폼 구축을 추진한다."
+    },
+    {
+      "category": "국내",
+      "defense": false,
+      "title": "한화 건설부문, 데이터센터 시장 공략 강화…전력·냉각 기술 개발",
+      "source": "머니투데이",
+      "published": "12.16. 16:24 KST",
+      "url": "https://www.mt.co.kr/estate/2026/12/16/2026121615463971342",
+      "summary": "한화 건설부문은 AI 데이터센터 전력 소비 절감 기술 개발을 추진한다."
+    },
+    {
+      "category": "국외",
+      "defense": true,
+      "title": "미 국방부, AI 연산 역량 확대에 추가 500억 달러 요청 보도",
+      "source": "Anadolu Agency",
+      "published": "12.16. 현지 날짜, 시각 미확인",
+      "url": "https://www.aa.com.tr/en/americas/pentagon-seeks-additional-50b-to-expand-ai-computing-capabilities-report/4160789",
+      "summary": "미 국방부가 AI 연산 인프라 확충을 위한 추가 재원을 요청했다는 보도가 나왔다."
+    },
+    {
+      "category": "국외",
+      "defense": false,
+      "title": "ST마이크로일렉트로닉스, 아마존과 AI 데이터센터용 레이저 칩 계약",
+      "source": "Reuters",
+      "published": "12.16. 현지 날짜, 시각 미확인",
+      "url": "https://www.reuters.com/business/retail-consumer/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-2026-12-16/",
+      "summary": "ST마이크로일렉트로닉스가 아마존과 수십억 달러 규모의 AI 데이터센터용 레이저 칩 계약을 체결했다."
+    },
+    {
+      "category": "국외",
+      "defense": false,
+      "title": "호주 유니버설스토어, 고객·직원 데이터 관련 사이버 침해 공개",
+      "source": "Reuters",
+      "published": "12.16. 현지 날짜, 시각 미확인",
+      "url": "https://www.reuters.com/legal/litigation/australias-universal-store-reports-cyber-breach-involving-customer-employee-data-2026-12-16/",
+      "summary": "호주 유통기업 유니버설스토어가 고객과 직원 데이터 관련 사이버 침해를 공개했다."
+    },
+    {
+      "category": "국외",
+      "defense": false,
+      "title": "호주 오리진에너지, 일주일 내 두 번째 사이버보안 사고 조사",
+      "source": "Reuters",
+      "published": "12.16. 현지 날짜, 시각 미확인",
+      "url": "https://www.reuters.com/business/energy/australias-origin-energy-probes-second-cybersecurity-incident-week-2026-12-16/",
+      "summary": "오리진에너지가 일주일 사이 발생한 두 번째 사이버보안 사고를 조사 중이다."
+    }
+  ],
+  "video": {
+    "status": "미확보",
+    "reason": "한국어 관련 영상 제목·채널·URL은 확인했으나 재생시간 및 실제 재생 미확인",
+    "candidate": {
+      "title": "[ㄹㅇ쉬운 DATAWARE™] 데이터 품질 관리의 A to Z | 6.도메인 규칙 관리",
+      "channel": "엔코아",
+      "url": "https://www.youtube.com/watch?v=9W-wn06oY3E"
+    },
+    "searchUrl": "https://www.youtube.com/results?search_query=데이터+품질+관리"
+  }
+}
